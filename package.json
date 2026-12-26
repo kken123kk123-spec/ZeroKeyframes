@@ -1,0 +1,43 @@
+{
+  "name": "zerokeyframes",
+  "version": "0.1.0",
+  "description": "0 Keyframes, 0 After Effects — Open-source Agent Skill & deterministic 4K 60fps motion graphics engine for any AI agent.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "zerokeyframes": "./engine/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=2",
+    "verify": "node scripts/verify-repo.mjs",
+    "build-demos": "node scripts/build-demos.mjs",
+    "list-styles": "node engine/cli.mjs list-styles",
+    "stills": "node engine/cli.mjs stills",
+    "preview": "node engine/cli.mjs preview",
+    "master": "node engine/cli.mjs master",
+    "qa": "node engine/cli.mjs qa",
+    "doctor": "node engine/cli.mjs doctor",
+    "init": "node engine/cli.mjs init",
+    "patch": "node engine/cli.mjs patch",
+    "mux": "node engine/cli.mjs mux",
+    "audio": "node engine/cli.mjs audio"
+  },
+  "keywords": [
+    "agent-skills",
+    "motion-graphics",
+    "video-generation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "ffmpeg",
+    "playwright",
+    "creator-tools"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kken123kk123-spec/ZeroKeyframes.git"
+  }
+}
