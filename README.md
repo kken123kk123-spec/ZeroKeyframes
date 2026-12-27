@@ -24,21 +24,21 @@ Every clip below was rendered **100% from deterministic code** with **0 After Ef
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
-      <img src="assets/demos/hero-flagship.webp" width="100%" alt="Claude Opus 5.6 54s 4K 60fps Flagship Launch Film"><br>
-      <strong>Flagship 54s Launch Film</strong><br>
-      <sub><code>Claude Code (Opus 5.6)</code> · 4K 60fps</sub><br>
+      <img src="assets/demos/hero-flagship.webp" width="100%" alt="ZeroKeyframes 4K 60fps Flagship Launch Film"><br>
+      <strong>Flagship Launch Film</strong><br>
+      <sub><code>Claude Code</code> · 4K 60fps</sub><br>
       <sub>Refractive 3D glass, sunset keycap ocean, all 8 styles &amp; 444-cue procedural score</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <img src="assets/demos/proof-codex.webp" width="100%" alt="Codex No-Claude 4K 60fps Proof"><br>
       <strong>No-Claude Proof · "Soundwave"</strong><br>
-      <sub><code>Codex (GPT-6.3 Astra)</code> · 4K 60fps</sub><br>
+      <sub><code>Codex</code> · 4K 60fps</sub><br>
       <sub>Built with ZERO Claude: custom WebGL2 ferrofluid waves, glass droplet &amp; synced drop</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <img src="assets/demos/proof-deepseek.webp" width="100%" alt="DeepSeek No-Claude Proof"><br>
       <strong>No-Claude Proof · "Walk into Film"</strong><br>
-      <sub><code>DeepSeek (V41-Flash)</code> · 4K 60fps</sub><br>
+      <sub><code>DeepSeek</code> · 4K 60fps</sub><br>
       <sub>Built with a fast, low-cost domestic model using ZeroKeyframes' torn-paper cinema kit</sub>
     </td>
   </tr>
@@ -55,7 +55,7 @@ The catch: most creators **don't have Claude Code**, and pasting a generic promp
 **ZeroKeyframes bridges the model gap with a 3-layer studio stack:**
 
 1. **Director Brain (`skills/zero-keyframes/`)** — Tell any AI your idea in plain English or Chinese. The skill diagnoses your subject, recommends the **Top 3 matching visual styles**, locks a beat map, enforces physical-world continuity & anti-slop rules, and keeps all essential copy inside platform safe zones.
-2. **Opus-Crafted Cinema Kit (`templates/`)** — 8 rebuilt 15-second continuous-take motion templates powered by a shared analytic 3D/glass/paper toolkit (`kit.js`) and clean `config.js` customization. Even lightweight models like DeepSeek produce razor-sharp 4K cinema by composing on real craft primitives.
+2. **Studio-Crafted Cinema Kit (`templates/`)** — 8 rebuilt 15-second continuous-take motion templates powered by a shared analytic 3D/glass/paper toolkit (`kit.js`) and clean `config.js` customization. Even lightweight models like DeepSeek produce razor-sharp 4K cinema by composing on real craft primitives.
 3. **Zero-Dependency Production Engine (`engine/`)** — Built with **zero npm runtime dependencies**:
    - **Parallel multi-worker 4K 60fps rendering** (`2160×2880`, `2160×3840`, `3840×2160`, H.264 High, BT.709 `yuv420p`)
    - **Lossless surgical `patch`** — fix a 3-second glitch and splice it bit-for-bit into an existing 4K master in minutes instead of re-rendering the whole film
@@ -177,9 +177,9 @@ node engine/cli.mjs mux --video out/my-film-4k.mp4 --bgm your-track.mp3 --sfx my
 
 | Model | Sweet Spot with ZeroKeyframes |
 |---|---|
-| **Claude Code (Opus 5.6)** | Bespoke 3D WebGL2 worlds, character choreography, multi-style flagship reels (all 8 styles) |
-| **Codex (GPT-6.3 Astra)** | Custom WebGL2 fluid/optical shaders, Dark Keynote (`03`), Apple Morph (`01`), Data Story (`06`) |
-| **DeepSeek / Gemini / Kimi / Web Chats** | Customizing our Opus-crafted `kit.js` templates (`07` Zine, `02` Street Kinetic, `04` Editorial, `06` Data Story) → razor-sharp 4K 60fps with zero flat-slide drift |
+| **Claude Code** | Bespoke 3D WebGL2 worlds, character choreography, multi-style flagship reels (all 8 styles) |
+| **Codex** | Custom WebGL2 fluid/optical shaders, Dark Keynote (`03`), Apple Morph (`01`), Data Story (`06`) |
+| **DeepSeek / Gemini / Kimi / Web Chats** | Customizing our studio-crafted `kit.js` templates (`07` Zine, `02` Street Kinetic, `04` Editorial, `06` Data Story) → razor-sharp 4K 60fps with zero flat-slide drift |
 
 ---
 
