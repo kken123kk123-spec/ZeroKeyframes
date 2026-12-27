@@ -25,21 +25,21 @@
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
-      <img src="assets/demos/hero-flagship.webp" width="100%" alt="Claude Opus 5.6 54秒 4K 60fps 旗舰镇楼片"><br>
-      <strong>54 秒旗舰镇楼大片</strong><br>
-      <sub><code>Claude Code (Opus 5.6)</code> · 真 4K 60fps</sub><br>
+      <img src="assets/demos/hero-flagship.webp" width="100%" alt="ZeroKeyframes 4K 60fps 旗舰镇楼片"><br>
+      <strong>旗舰镇楼大片</strong><br>
+      <sub><code>Claude Code</code> · 真 4K 60fps</sub><br>
       <sub>3D 折射玻璃、日落键帽海洋、8 种画风全展开 + 444 节点卡点配乐</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <img src="assets/demos/proof-codex.webp" width="100%" alt="Codex 无 Claude 4K 实测《声浪》"><br>
       <strong>无 Claude 实测 · 《声浪》</strong><br>
-      <sub><code>Codex (GPT-6.3 Astra)</code> · 真 4K 60fps</sub><br>
+      <sub><code>Codex</code> · 真 4K 60fps</sub><br>
       <sub>全程零 Claude：自研 WebGL2 3D 磁流体声浪、琥珀玻璃水滴与重低音 Drop</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <img src="assets/demos/proof-deepseek.webp" width="100%" alt="DeepSeek 无 Claude 实测《把散步拍成电影》"><br>
       <strong>国产模型实测 · 《把散步拍成电影》</strong><br>
-      <sub><code>DeepSeek (V41-Flash)</code> · 真 4K 60fps</sub><br>
+      <sub><code>DeepSeek</code> · 真 4K 60fps</sub><br>
       <sub>低成本国产模型调用 ZeroKeyframes 手撕纸艺底座，刀锋级 4K 绘本电影质感</sub>
     </td>
   </tr>
@@ -59,7 +59,7 @@
 **ZeroKeyframes 用「三层好莱坞片场架构」彻底打通：**
 
 1. **导演大脑（`skills/zero-keyframes/`）**：标准化 Agent Skill。用大白话告诉 AI 你的题材，它会自动从 8 大画风里**推荐最搭的 3 种供你挑选**，锁定节拍分镜，执行“一镜到底、色彩淹屏、说人话不写开发黑话”五大铁律。
-2. **Opus 亲手雕琢的电影底座（`templates/`）**：8 套全面重制的 15 秒一镜到底循环母版，内置 41 KB 解析 3D/液态玻璃/手撕纸艺共享底座（`kit.js`）和极简 `config.js`。**哪怕用 DeepSeek 等轻量模型，踩在顶级底座上依然稳出真 4K 大片。**
+2. **电影级高定动效底座（`templates/`）**：8 套全面重制的 15 秒一镜到底循环母版，内置 41 KB 解析 3D/液态玻璃/手撕纸艺共享底座（`kit.js`）和极简 `config.js`。**哪怕用 DeepSeek 等轻量模型，踩在顶级底座上依然稳出真 4K 大片。**
 3. **零依赖工业级渲染与音频引擎（`engine/`）**：**0 个第三方 npm 依赖**，开箱即用：
    - **多线程分段 4K 60fps 渲染**（`2160×2880` / `2160×3840` / `3840×2160`，广播级 H.264 High · BT.709 `yuv420p`）
    - **外科手术级无损补渲 `patch`**：4K 成片里改 3 秒小穿帮，只重渲受影响的分段并逐字节无损拼接，几分钟搞定不用整片重渲
@@ -180,9 +180,9 @@ node engine/cli.mjs mux --video out/my-film-4k.mp4 --bgm your-track.mp3 --sfx my
 
 | 你手头的 AI | 用 ZeroKeyframes 最惊艳的打开方式 |
 |---|---|
-| **Claude Code (Opus 5.6)** | 放开手脚创作定制 3D 着色器、角色叙事与多画风综合大片（8 种风格全天花板） |
-| **Codex (GPT-6.3 Astra)** | 自研 WebGL2 流体/光学 3D 大片、暗黑科技发布会（`03`）、苹果液态（`01`）、数据视觉（`06`） |
-| **DeepSeek / Gemini / Kimi / 网页版 AI** | 直接调用内置 Opus 电影底座定制（`07` 手撕纸艺、`02` 街头大字报、`04` 科普图解、`06` 动态数据）→ 稳出刀锋级真 4K |
+| **Claude Code** | 放开手脚创作定制 3D 着色器、角色叙事与多画风综合大片（8 种风格全天花板） |
+| **Codex** | 自研 WebGL2 流体/光学 3D 大片、暗黑科技发布会（`03`）、苹果液态（`01`）、数据视觉（`06`） |
+| **DeepSeek / Gemini / Kimi / 网页版 AI** | 直接调用内置电影级底座定制（`07` 手撕纸艺、`02` 街头大字报、`04` 科普图解、`06` 动态数据）→ 稳出刀锋级真 4K |
 
 ---
 
